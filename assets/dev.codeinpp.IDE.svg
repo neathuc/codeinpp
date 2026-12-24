@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <defs>
+    <!-- Rounded regular pointy-top hexagon clip path -->
+    <clipPath id="hex-clip">
+      <path d="M 240,42
+               Q 256,33 272,42
+               L 434,135
+               Q 450,144 450,162
+               L 450,350
+               Q 450,368 434,377
+               L 272,470
+               Q 256,479 240,470
+               L 78,377
+               Q 62,368 62,350
+               L 62,162
+               Q 62,144 78,135 Z"/>
+    </clipPath>
+
+    <!-- Facet gradients matching Option B1 -->
+    <linearGradient id="facet-tl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9333EA"/>
+      <stop offset="100%" stop-color="#6D28D9"/>
+    </linearGradient>
+    <linearGradient id="facet-bl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4C1D95"/>
+      <stop offset="100%" stop-color="#2E236C"/>
+    </linearGradient>
+    <linearGradient id="facet-tr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4338CA"/>
+      <stop offset="100%" stop-color="#2B256B"/>
+    </linearGradient>
+    <linearGradient id="facet-mr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#252162"/>
+      <stop offset="100%" stop-color="#1E1B4B"/>
+    </linearGradient>
+    <linearGradient id="facet-br" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#24205E"/>
+      <stop offset="100%" stop-color="#17153B"/>
+    </linearGradient>
+
+    <!-- Rim highlight gradient -->
+    <linearGradient id="rim-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.85"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#312E81" stop-opacity="0.9"/>
+    </linearGradient>
+
+    <!-- Cyan molecular ring glow -->
+    <linearGradient id="cyan-ring" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#67E8F9"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+
+    <!-- Lavender aromatic double-bond gradient -->
+    <linearGradient id="double-bond" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DDD6FE"/>
+      <stop offset="100%" stop-color="#A78BFA"/>
+    </linearGradient>
+
+    <!-- Crisp subtle shadows -->
+    <filter id="outer-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#090717" flood-opacity="0.48"/>
+    </filter>
+    <filter id="symbol-shadow" x="-15%" y="-15%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="6" flood-color="#0D0B24" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+
+  <!-- Outer faceted hexagon with soft elevation -->
+  <g filter="url(#outer-shadow)">
+    <g clip-path="url(#hex-clip)">
+      <!-- Base fill -->
+      <rect x="0" y="0" width="512" height="512" fill="#2B256B"/>
+
+      <!-- Left bright violet-purple upper facet -->
+      <polygon points="256,256 256,20 40,145 40,375" fill="url(#facet-tl)"/>
+      <!-- Left-bottom deep violet-indigo facet -->
+      <polygon points="256,256 40,375 256,492" fill="url(#facet-bl)"/>
+      <!-- Right-top royal indigo facet -->
+      <polygon points="256,256 256,20 472,145" fill="url(#facet-tr)"/>
+      <!-- Right-middle dark indigo facet (frames the ++ signs) -->
+      <polygon points="256,256 472,145 472,375" fill="url(#facet-mr)"/>
+      <!-- Right-bottom midnight indigo facet -->
+      <polygon points="256,256 472,375 256,492" fill="url(#facet-br)"/>
+
+      <!-- Subtle specular sheen across top-left bevel -->
+      <polygon points="256,33 62,145 256,256" fill="#FFFFFF" fill-opacity="0.06"/>
+    </g>
+
+    <!-- Crisp beveled border -->
+    <path d="M 240,42
+             Q 256,33 272,42
+             L 434,135
+             Q 450,144 450,162
+             L 450,350
+             Q 450,368 434,377
+             L 272,470
+             Q 256,479 240,470
+             L 78,377
+             Q 62,368 62,350
+             L 62,162
+             Q 62,144 78,135 Z"
+          fill="none" stroke="url(#rim-grad)" stroke-width="6"/>
+  </g>
+
+  <!-- Organic chemistry benzene ring (Codeine molecular motif) -->
+  <g>
+    <!-- Main aromatic hexagon ring -->
+    <polygon points="256,74 413.6,165 413.6,347 256,438 98.4,347 98.4,165"
+             fill="none" stroke="url(#cyan-ring)" stroke-width="8.5" stroke-linejoin="round"/>
+
+    <!-- Three alternating aromatic double-bond bars -->
+    <line x1="120" y1="188" x2="120" y2="324"
+          stroke="#E9D5FF" stroke-width="7.5" stroke-linecap="round" opacity="0.90"/>
+    <line x1="276" y1="108" x2="386" y2="171.5"
+          stroke="url(#double-bond)" stroke-width="7.5" stroke-linecap="round" opacity="0.92"/>
+    <line x1="276" y1="404" x2="386" y2="340.5"
+          stroke="url(#double-bond)" stroke-width="7.5" stroke-linecap="round" opacity="0.92"/>
+
+    <!-- Glowing cyan molecular atom nodes at vertices -->
+    <g fill="#38BDF8" stroke="#BAE6FD" stroke-width="2.5">
+      <circle cx="256" cy="74" r="13"/>
+      <circle cx="413.6" cy="165" r="13"/>
+      <circle cx="413.6" cy="347" r="13"/>
+      <circle cx="256" cy="438" r="13"/>
+      <circle cx="98.4" cy="347" r="13"/>
+      <circle cx="98.4" cy="165" r="13"/>
+    </g>
+  </g>
+
+  <!-- Bold pure-white geometric "C" + electric-cyan "++" -->
+  <g filter="url(#symbol-shadow)">
+    <!-- Geometric "C" centered at (256, 256): outer R=106, inner R=53, 62 deg right opening -->
+    <path d="M 346.9,201.4
+             A 106,106 0 1 0 346.9,310.6
+             L 301.5,283.3
+             A 53,53 0 1 1 301.5,228.7 Z"
+          fill="#FFFFFF"/>
+
+    <!-- First electric-cyan "+" -->
+    <path d="M 321,234 H 334 V 250 H 350 V 262 H 334 V 278 H 321 V 262 H 305 V 250 H 321 Z"
+          fill="#22D3EE"/>
+
+    <!-- Second electric-cyan "+" -->
+    <path d="M 372,234 H 385 V 250 H 401 V 262 H 385 V 278 H 372 V 262 H 356 V 250 H 372 Z"
+          fill="#22D3EE"/>
+  </g>
+</svg>

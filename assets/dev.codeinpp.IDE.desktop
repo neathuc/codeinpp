@@ -1,0 +1,12 @@
+[Desktop Entry]
+Name=Codein++
+GenericName=C/C++ IDE
+Comment=Fast, modern, native C and C++ IDE for Linux
+Exec=codeinpp
+Icon=dev.codeinpp.IDE
+Terminal=false
+Type=Application
+Categories=Development;IDE;
+Keywords=C;C++;IDE;Compiler;Debugger;GDB;Clang;GCC;Codein++;
+StartupNotify=true
+StartupWMClass=dev.codeinpp.IDE

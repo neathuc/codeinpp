@@ -1,0 +1,18 @@
+[package]
+name = "codeinpp"
+version = "0.1.0"
+edition = "2024"
+description = "Codein++ — Fast, modern C/C++ IDE for Linux built with Rust and GTK4"
+authors = ["Neath <davidcostadias@gmail.com>"]
+license = "MIT"
+repository = "https://github.com/Neath/codeinpp"
+readme = "README.md"
+keywords = ["ide", "cpp", "gtk4", "editor", "debugger"]
+categories = ["development-tools", "text-editors"]
+
+[dependencies]
+gtk4 = { version = "0.11", features = ["v4_14"] }
+sourceview5 = "0.11"
+vte4 = "0.10"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
